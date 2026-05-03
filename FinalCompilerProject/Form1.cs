@@ -96,5 +96,15 @@ namespace FinalCompilerProject
                 ? Color.FromArgb(30, 58, 45)
                 : Color.FromArgb(58, 30, 35);
         }
+
+        private void dgvTokens_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
+        }
+
+        private void lblResult_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
